@@ -1,0 +1,151 @@
+audit_id,paper,item,displayed,quote_found,page_correct,support,sample,reference
+E001,reader_study_38,14b,Yes,Yes,Yes,No,additional mismatch,No
+E002,reader_study_69,14c,Yes,Yes,Yes,Yes,random,Yes
+E003,reader_study_94,13c,Yes,Yes,Yes,Yes,random,Yes
+E004,reader_study_03,5,Yes,Yes,Yes,Yes,random,Yes
+E005,reader_study_70,13a,Yes,Yes,Yes,Yes,random,Yes
+E006,reader_study_50,14a,Yes,Yes,Yes,Yes,random,Yes
+E007,reader_study_37,12e,No,No quote,Unavailable,Yes,random,No
+E008,reader_study_45,16b,N.A.,No quote,Unavailable,No,additional mismatch,Yes
+E009,reader_study_92,10,No,No quote,Unavailable,No,additional mismatch,N.A.
+E010,reader_study_18,1a,Yes,Yes,Yes,Yes,random,Yes
+E011,reader_study_33,13c,No,No quote,Unavailable,Yes,random,No
+E012,reader_study_05,20,Yes,Yes,Yes,Yes,random,Yes
+E013,reader_study_37,10,No,Yes,Yes,No,random,Yes
+E014,reader_study_63,12c,No,No quote,Unavailable,No,random,Yes
+E015,reader_study_60,13a,Yes,No quote,No,Yes,random,Yes
+E016,reader_study_13,16c,No,No quote,Unavailable,No,additional mismatch,N.A.
+E017,reader_study_31,14b,Yes,No quote,Unavailable,No,additional mismatch,No
+E018,reader_study_59,2,Yes,Yes,Yes,Yes,random,Yes
+E019,reader_study_87,12d,N.A.,No quote,Unavailable,Yes,random,N.A.
+E020,reader_study_42,18,Yes,Yes,Yes,Yes,random,Yes
+E021,reader_study_44,13a,Yes,Yes,Yes,Yes,random,Yes
+E022,reader_study_21,13b,N.A.,No quote,Unavailable,No,additional mismatch,No
+E023,reader_study_87,5,Yes,Yes,Yes,Yes,random,Yes
+E024,reader_study_37,7,Yes,Yes,Yes,Yes,random,Yes
+E025,reader_study_01,16a,Yes,Yes,Yes,Yes,random,Yes
+E026,reader_study_69,3,Yes,Yes,Yes,Yes,random,Yes
+E027,reader_study_08,12a,Yes,Yes,Yes,Yes,random,Yes
+E028,reader_study_80,14b,Yes,Yes,Yes,No,additional mismatch,No
+E029,reader_study_06,16c,No,No quote,Unavailable,No,additional mismatch,Yes
+E030,reader_study_31,12e,Yes,Yes,Yes,No,additional mismatch,N.A.
+E031,reader_study_35,12c,No,No quote,Unavailable,No,additional mismatch,Yes
+E032,reader_study_93,16c,No,No quote,Unavailable,No,random,N.A.
+E033,reader_study_56,16b,N.A.,No quote,Unavailable,No,additional mismatch,Yes
+E034,reader_study_95,11,Yes,No quote,Unavailable,Yes,random,Yes
+E035,reader_study_38,11,Yes,Yes,Yes,Yes,random,Yes
+E036,reader_study_14,10,No,No quote,Unavailable,No,random,Yes
+E037,reader_study_01,16c,N.A.,No quote,Unavailable,No,additional mismatch,Yes
+E038,reader_study_27,22,Yes,Yes,Yes,Yes,random,Yes
+E039,reader_study_29,10,No,No quote,Unavailable,Yes,random,No
+E040,reader_study_09,7,Yes,Yes,Yes,Yes,random,Yes
+E041,reader_study_80,16b,N.A.,No quote,Unavailable,No,additional mismatch,Yes
+E042,reader_study_73,5,Yes,Yes,Yes,Yes,random,Yes
+E043,reader_study_86,12d,N.A.,No quote,Unavailable,Yes,random,N.A.
+E044,reader_study_86,1a,Yes,Yes,Yes,No,random,Yes
+E045,reader_study_76,8,Yes,Yes,Yes,Yes,random,Yes
+E046,reader_study_13,21,No,No quote,No,No,additional mismatch,Yes
+E047,reader_study_55,14b,No,No quote,Unavailable,Yes,random,No
+E048,reader_study_57,16b,N.A.,No quote,Unavailable,No,additional mismatch,Yes
+E049,reader_study_17,16b,N.A.,No quote,Unavailable,No,additional mismatch,Yes
+E050,reader_study_02,12d,Yes,Yes,Yes,No,additional mismatch,N.A.
+E051,reader_study_46,17,No,No quote,Unavailable,No,additional mismatch,Yes
+E052,reader_study_86,12c,Yes,Yes,No,No,additional mismatch,No
+E053,reader_study_39,1b,Yes,No quote,Unavailable,Yes,random,Yes
+E054,reader_study_22,12c,No,No quote,Unavailable,No,additional mismatch,Yes
+E055,reader_study_16,12c,No,No quote,Unavailable,Yes,random,No
+E056,reader_study_03,12d,N.A.,No quote,Unavailable,Yes,random,N.A.
+E057,reader_study_87,6b,No,Yes,Yes,No,additional mismatch,N.A.
+E058,reader_study_15,13a,Yes,Yes,Yes,Yes,random,Yes
+E059,reader_study_47,15,Yes,Yes,Yes,No,additional mismatch,N.A.
+E060,reader_study_60,17,No,No quote,Unavailable,No,additional mismatch,Yes
+E061,reader_study_62,13a,Yes,Yes,Yes,Yes,random,Yes
+E062,reader_study_58,6b,Yes,Yes,Yes,No,additional mismatch,N.A.
+E063,reader_study_62,1b,Yes,Yes,Yes,Yes,random,Yes
+E064,reader_study_10,16a,Yes,Yes,Yes,Yes,random,Yes
+E065,reader_study_04,16a,Yes,Yes,Yes,No,additional mismatch,No
+E066,reader_study_40,15,N.A.,No quote,Unavailable,No,additional mismatch,Yes
+E067,reader_study_87,8,Yes,Yes,Yes,Yes,random,Yes
+E068,reader_study_51,18,Yes,Yes,Yes,Yes,random,Yes
+E069,reader_study_07,10,No,No quote,Unavailable,No,additional mismatch,Yes
+E070,reader_study_99,16b,N.A.,No quote,Unavailable,No,additional mismatch,Yes
+E071,reader_study_49,14b,Yes,Yes,Yes,No,additional mismatch,No
+E072,reader_study_86,22,Yes,Yes,Yes,Yes,random,Yes
+E073,reader_study_70,16b,N.A.,No quote,Unavailable,Yes,random,N.A.
+E074,reader_study_08,15,N.A.,No quote,Unavailable,No,additional mismatch,Yes
+E075,reader_study_42,14c,Yes,Yes,Yes,No,additional mismatch,N.A.
+E076,reader_study_08,19,Yes,Yes,Yes,Yes,random,Yes
+E077,reader_study_43,10,No,No quote,Unavailable,No,additional mismatch,Yes
+E078,reader_study_44,13b,Yes,Yes,Yes,Yes,random,Yes
+E079,reader_study_20,18,Yes,Yes,Yes,Yes,random,Yes
+E080,reader_study_32,6a,Yes,Yes,Yes,Yes,random,Yes
+E081,reader_study_26,13a,Yes,No quote,Unavailable,Yes,random,Yes
+E082,reader_study_98,12b,No,No quote,Unavailable,No,additional mismatch,Yes
+E083,reader_study_46,12c,No,No quote,Unavailable,Yes,random,No
+E084,reader_study_90,10,No,Yes,Yes,No,additional mismatch,Yes
+E085,reader_study_65,9,Yes,Yes,Yes,Yes,random,Yes
+E086,reader_study_07,18,Yes,Yes,Yes,Yes,random,Yes
+E087,reader_study_70,12c,No,No quote,Unavailable,No,additional mismatch,Yes
+E088,reader_study_48,16c,N.A.,No quote,Unavailable,Yes,random,N.A.
+E089,reader_study_24,17,Yes,Yes,Yes,Yes,random,Yes
+E090,reader_study_79,6b,Yes,Yes,Yes,No,random,N.A.
+E091,reader_study_100,1b,Yes,Yes,Yes,Yes,random,Yes
+E092,reader_study_95,15,N.A.,No quote,Unavailable,No,additional mismatch,Yes
+E093,reader_study_69,16b,N.A.,No quote,Unavailable,Yes,random,N.A.
+E094,reader_study_51,12c,Yes,Yes,Yes,Yes,random,Yes
+E095,reader_study_06,19,Yes,Yes,Yes,Yes,random,Yes
+E096,reader_study_88,6b,N.A.,No quote,Unavailable,Yes,random,N.A.
+E097,reader_study_83,21,Yes,Yes,Yes,Yes,random,Yes
+E098,reader_study_21,12a,Yes,Yes,Yes,Yes,random,Yes
+E099,reader_study_65,14b,N.A.,No quote,Unavailable,No,additional mismatch,No
+E100,reader_study_40,19,Yes,Yes,Yes,Yes,random,Yes
+E101,reader_study_57,2,Yes,Yes,Yes,Yes,random,Yes
+E102,reader_study_50,17,No,No quote,Unavailable,No,additional mismatch,Yes
+E103,reader_study_25,2,Yes,Yes,Yes,Yes,random,Yes
+E104,reader_study_57,3,Yes,Yes,Yes,Yes,random,Yes
+E105,reader_study_44,15,N.A.,No quote,Unavailable,No,random,Yes
+E106,reader_study_85,20,Yes,Yes,Yes,Yes,random,Yes
+E107,reader_study_07,16b,Yes,Yes,Yes,Yes,random,Yes
+E108,reader_study_34,12a,Yes,Yes,Yes,Yes,random,Yes
+E109,reader_study_52,12d,N.A.,No quote,Unavailable,No,random,Yes
+E110,reader_study_35,14c,Yes,Yes,Yes,Yes,random,Yes
+E111,reader_study_15,2,Yes,Yes,Yes,Yes,random,Yes
+E112,reader_study_62,18,Yes,Yes,Yes,Yes,random,Yes
+E113,reader_study_99,6a,Yes,Yes,Yes,Yes,random,Yes
+E114,reader_study_79,12e,Yes,Yes,No,No,random,N.A.
+E115,reader_study_56,13b,Yes,Yes,Yes,Yes,random,Yes
+E116,reader_study_41,2,Yes,Yes,Yes,Yes,random,Yes
+E117,reader_study_99,12c,No,No quote,Unavailable,No,random,Yes
+E118,reader_study_55,14a,Yes,Yes,Yes,Yes,random,Yes
+E119,reader_study_02,1b,Yes,Yes,Yes,Yes,random,Yes
+E120,reader_study_36,10,No,Yes,Yes,Yes,random,No
+E121,reader_study_48,14c,Yes,Yes,No,Yes,random,Yes
+E122,reader_study_75,12c,N.A.,No quote,Unavailable,No,additional mismatch,Yes
+E123,reader_study_12,3,Yes,Yes,Yes,Yes,random,Yes
+E124,reader_study_18,6a,Yes,Yes,Yes,Yes,random,Yes
+E125,reader_study_42,12c,N.A.,No quote,Unavailable,No,additional mismatch,No
+E126,reader_study_16,22,Yes,Yes,Yes,Yes,random,Yes
+E127,reader_study_15,12e,Yes,Yes,Yes,No,additional mismatch,No
+E128,reader_study_65,6b,N.A.,No quote,Unavailable,Yes,random,N.A.
+E129,reader_study_06,14a,Yes,Yes,Yes,Yes,random,Yes
+E130,reader_study_02,6a,Yes,Yes,Yes,Yes,random,Yes
+E131,reader_study_28,16b,N.A.,No quote,Unavailable,No,additional mismatch,Yes
+E132,reader_study_52,12e,No,No quote,Unavailable,No,additional mismatch,N.A.
+E133,reader_study_05,12c,No,No quote,Unavailable,No,additional mismatch,Yes
+E134,reader_study_48,16b,N.A.,No quote,Unavailable,No,additional mismatch,Yes
+E135,reader_study_39,5,Yes,Yes,Yes,Yes,random,Yes
+E136,reader_study_31,12d,Yes,Yes,No,Yes,random,Yes
+E137,reader_study_64,14b,Yes,Yes,Yes,No,additional mismatch,No
+E138,reader_study_46,19,Yes,Yes,Yes,Yes,random,Yes
+E139,reader_study_66,12c,No,No quote,No,No,additional mismatch,Yes
+E140,reader_study_67,12b,No,No quote,Unavailable,No,additional mismatch,Yes
+E141,reader_study_90,19,Yes,Yes,Yes,Yes,random,Yes
+E142,reader_study_06,22,Yes,Yes,Yes,No,additional mismatch,No
+E143,reader_study_70,9,Yes,Yes,Yes,Yes,random,Yes
+E144,reader_study_44,1b,Yes,Yes,Yes,Yes,random,Yes
+E145,reader_study_53,16a,Yes,Yes,Yes,Yes,random,Yes
+E146,reader_study_94,12b,No,No quote,Unavailable,No,random,N.A.
+E147,reader_study_45,1a,Yes,Yes,Yes,Yes,random,Yes
+E148,reader_study_65,16c,No,No quote,Unavailable,No,additional mismatch,Yes
+E149,reader_study_83,12b,Yes,Yes,No,No,random,N.A.
+E150,reader_study_50,3,Yes,Yes,No,Yes,random,Yes

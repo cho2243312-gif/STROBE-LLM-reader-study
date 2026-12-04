@@ -1,0 +1,401 @@
+paper,journal,period,reader,mode,time_min
+reader_study_01,Radiology,1,1,Standalone,15.25
+reader_study_01,Radiology,1,2,Standalone,12.0
+reader_study_01,Radiology,1,3,AI-assisted,5.0833
+reader_study_01,Radiology,1,4,AI-assisted,4.8417
+reader_study_02,Radiology,1,1,Standalone,14.5167
+reader_study_02,Radiology,1,2,Standalone,21.0
+reader_study_02,Radiology,1,3,AI-assisted,7.25
+reader_study_02,Radiology,1,4,AI-assisted,6.9617
+reader_study_03,Radiology,1,1,Standalone,10.15
+reader_study_03,Radiology,1,2,Standalone,11.0
+reader_study_03,Radiology,1,3,AI-assisted,5.1833
+reader_study_03,Radiology,1,4,AI-assisted,5.3081
+reader_study_04,Radiology,1,1,Standalone,9.8
+reader_study_04,Radiology,1,2,Standalone,11.0
+reader_study_04,Radiology,1,3,AI-assisted,5.05
+reader_study_04,Radiology,1,4,AI-assisted,4.8414
+reader_study_05,Radiology,1,1,Standalone,10.8667
+reader_study_05,Radiology,1,2,Standalone,11.0
+reader_study_05,Radiology,1,3,AI-assisted,5.1667
+reader_study_05,Radiology,1,4,AI-assisted,5.1261
+reader_study_06,Radiology,1,1,Standalone,8.4167
+reader_study_06,Radiology,1,2,Standalone,13.0
+reader_study_06,Radiology,1,3,AI-assisted,5.1167
+reader_study_06,Radiology,1,4,AI-assisted,4.8758
+reader_study_07,Radiology,1,1,Standalone,9.2667
+reader_study_07,Radiology,1,2,Standalone,14.5
+reader_study_07,Radiology,1,3,AI-assisted,5.55
+reader_study_07,Radiology,1,4,AI-assisted,5.5839
+reader_study_08,Radiology,1,1,Standalone,11.2833
+reader_study_08,Radiology,1,2,Standalone,11.0
+reader_study_08,Radiology,1,3,AI-assisted,5.45
+reader_study_08,Radiology,1,4,AI-assisted,5.2975
+reader_study_09,Radiology,1,1,Standalone,12.0167
+reader_study_09,Radiology,1,2,Standalone,8.0
+reader_study_09,Radiology,1,3,AI-assisted,5.1833
+reader_study_09,Radiology,1,4,AI-assisted,5.3172
+reader_study_10,Radiology,1,1,Standalone,9.55
+reader_study_10,Radiology,1,2,Standalone,8.0
+reader_study_10,Radiology,1,3,AI-assisted,5.7833
+reader_study_10,Radiology,1,4,AI-assisted,5.6186
+reader_study_11,Radiology,1,1,Standalone,13.2
+reader_study_11,Radiology,1,2,Standalone,10.5
+reader_study_11,Radiology,1,3,AI-assisted,5.35
+reader_study_11,Radiology,1,4,AI-assisted,5.2856
+reader_study_12,Radiology,1,1,Standalone,12.6333
+reader_study_12,Radiology,1,2,Standalone,12.0
+reader_study_12,Radiology,1,3,AI-assisted,5.5
+reader_study_12,Radiology,1,4,AI-assisted,5.3703
+reader_study_13,Radiology,1,1,Standalone,9.7333
+reader_study_13,Radiology,1,2,Standalone,10.0
+reader_study_13,Radiology,1,3,AI-assisted,5.4667
+reader_study_13,Radiology,1,4,AI-assisted,5.4864
+reader_study_14,Radiology,1,1,Standalone,9.4833
+reader_study_14,Radiology,1,2,Standalone,10.5
+reader_study_14,Radiology,1,3,AI-assisted,5.8667
+reader_study_14,Radiology,1,4,AI-assisted,6.0597
+reader_study_15,Radiology,1,1,Standalone,8.85
+reader_study_15,Radiology,1,2,Standalone,11.0
+reader_study_15,Radiology,1,3,AI-assisted,5.25
+reader_study_15,Radiology,1,4,AI-assisted,5.3572
+reader_study_16,Radiology,1,1,Standalone,11.2833
+reader_study_16,Radiology,1,2,Standalone,8.0
+reader_study_16,Radiology,1,3,AI-assisted,6.5333
+reader_study_16,Radiology,1,4,AI-assisted,6.7653
+reader_study_17,Radiology,1,1,Standalone,8.55
+reader_study_17,Radiology,1,2,Standalone,10.0
+reader_study_17,Radiology,1,3,AI-assisted,5.65
+reader_study_17,Radiology,1,4,AI-assisted,5.5681
+reader_study_18,Radiology,1,1,Standalone,9.3167
+reader_study_18,Radiology,1,2,Standalone,15.0
+reader_study_18,Radiology,1,3,AI-assisted,5.3333
+reader_study_18,Radiology,1,4,AI-assisted,5.4408
+reader_study_19,Radiology,1,1,Standalone,8.85
+reader_study_19,Radiology,1,2,Standalone,9.0
+reader_study_19,Radiology,1,3,AI-assisted,5.3667
+reader_study_19,Radiology,1,4,AI-assisted,5.2294
+reader_study_20,Radiology,1,1,Standalone,10.65
+reader_study_20,Radiology,1,2,Standalone,10.0
+reader_study_20,Radiology,1,3,AI-assisted,5.3167
+reader_study_20,Radiology,1,4,AI-assisted,5.3469
+reader_study_21,Radiology,1,1,Standalone,8.2333
+reader_study_21,Radiology,1,2,Standalone,11.0
+reader_study_21,Radiology,1,3,AI-assisted,5.15
+reader_study_21,Radiology,1,4,AI-assisted,5.3156
+reader_study_22,Radiology,1,1,Standalone,9.1833
+reader_study_22,Radiology,1,2,Standalone,12.0
+reader_study_22,Radiology,1,3,AI-assisted,5.9
+reader_study_22,Radiology,1,4,AI-assisted,5.8417
+reader_study_23,Radiology,1,1,Standalone,8.9
+reader_study_23,Radiology,1,2,Standalone,6.0
+reader_study_23,Radiology,1,3,AI-assisted,5.4
+reader_study_23,Radiology,1,4,AI-assisted,5.2447
+reader_study_24,Radiology,1,1,Standalone,11.05
+reader_study_24,Radiology,1,2,Standalone,9.0
+reader_study_24,Radiology,1,3,AI-assisted,7.5333
+reader_study_24,Radiology,1,4,AI-assisted,7.5794
+reader_study_25,Radiology,1,1,Standalone,9.5
+reader_study_25,Radiology,1,2,Standalone,10.0
+reader_study_25,Radiology,1,3,AI-assisted,5.1667
+reader_study_25,Radiology,1,4,AI-assisted,5.2103
+reader_study_26,Radiology,1,1,Standalone,9.6
+reader_study_26,Radiology,1,2,Standalone,8.5
+reader_study_26,Radiology,1,3,AI-assisted,7.3833
+reader_study_26,Radiology,1,4,AI-assisted,7.3783
+reader_study_27,Radiology,1,1,Standalone,7.8
+reader_study_27,Radiology,1,2,Standalone,8.5
+reader_study_27,Radiology,1,3,AI-assisted,5.1833
+reader_study_27,Radiology,1,4,AI-assisted,5.2492
+reader_study_28,Radiology,1,1,Standalone,8.0167
+reader_study_28,Radiology,1,2,Standalone,9.0
+reader_study_28,Radiology,1,3,AI-assisted,5.5
+reader_study_28,Radiology,1,4,AI-assisted,5.7728
+reader_study_29,Radiology,1,1,Standalone,7.9167
+reader_study_29,Radiology,1,2,Standalone,6.0
+reader_study_29,Radiology,1,3,AI-assisted,5.0167
+reader_study_29,Radiology,1,4,AI-assisted,4.8231
+reader_study_30,Radiology,1,1,Standalone,8.45
+reader_study_30,Radiology,1,2,Standalone,13.0
+reader_study_30,Radiology,1,3,AI-assisted,4.5
+reader_study_30,Radiology,1,4,AI-assisted,4.6208
+reader_study_31,Radiology,1,1,Standalone,11.1833
+reader_study_31,Radiology,1,2,Standalone,13.5
+reader_study_31,Radiology,1,3,AI-assisted,6.7
+reader_study_31,Radiology,1,4,AI-assisted,6.3669
+reader_study_32,Radiology,1,1,Standalone,8.3167
+reader_study_32,Radiology,1,2,Standalone,14.0
+reader_study_32,Radiology,1,3,AI-assisted,5.3833
+reader_study_32,Radiology,1,4,AI-assisted,5.2558
+reader_study_33,Radiology,1,1,Standalone,8.9167
+reader_study_33,Radiology,1,2,Standalone,7.0
+reader_study_33,Radiology,1,3,AI-assisted,5.1833
+reader_study_33,Radiology,1,4,AI-assisted,5.3969
+reader_study_34,Radiology,1,1,Standalone,12.6833
+reader_study_34,Radiology,1,2,Standalone,13.0
+reader_study_34,Radiology,1,3,AI-assisted,5.9
+reader_study_34,Radiology,1,4,AI-assisted,5.695
+reader_study_35,Radiology,1,1,Standalone,10.1333
+reader_study_35,Radiology,1,2,Standalone,9.0
+reader_study_35,Radiology,1,3,AI-assisted,7.2
+reader_study_35,Radiology,1,4,AI-assisted,7.0733
+reader_study_36,Radiology,1,1,Standalone,9.85
+reader_study_36,Radiology,1,2,Standalone,10.0
+reader_study_36,Radiology,1,3,AI-assisted,5.3333
+reader_study_36,Radiology,1,4,AI-assisted,5.1261
+reader_study_37,Radiology,1,1,Standalone,12.5333
+reader_study_37,Radiology,1,2,Standalone,7.5
+reader_study_37,Radiology,1,3,AI-assisted,4.8833
+reader_study_37,Radiology,1,4,AI-assisted,4.6672
+reader_study_38,Radiology,1,1,Standalone,9.2833
+reader_study_38,Radiology,1,2,Standalone,8.5
+reader_study_38,Radiology,1,3,AI-assisted,5.6167
+reader_study_38,Radiology,1,4,AI-assisted,5.885
+reader_study_39,Radiology,1,1,Standalone,8.7333
+reader_study_39,Radiology,1,2,Standalone,8.0
+reader_study_39,Radiology,1,3,AI-assisted,4.8833
+reader_study_39,Radiology,1,4,AI-assisted,5.0131
+reader_study_40,Radiology,1,1,Standalone,10.5833
+reader_study_40,Radiology,1,2,Standalone,10.5
+reader_study_40,Radiology,1,3,AI-assisted,4.4833
+reader_study_40,Radiology,1,4,AI-assisted,4.4722
+reader_study_41,Radiology,1,1,Standalone,9.0167
+reader_study_41,Radiology,1,2,Standalone,12.0
+reader_study_41,Radiology,1,3,AI-assisted,5.7
+reader_study_41,Radiology,1,4,AI-assisted,5.7156
+reader_study_42,Radiology,1,1,Standalone,12.9
+reader_study_42,Radiology,1,2,Standalone,9.5
+reader_study_42,Radiology,1,3,AI-assisted,5.2833
+reader_study_42,Radiology,1,4,AI-assisted,5.3836
+reader_study_43,European Radiology,1,1,Standalone,10.5167
+reader_study_43,European Radiology,1,2,Standalone,15.0
+reader_study_43,European Radiology,1,3,AI-assisted,5.9333
+reader_study_43,European Radiology,1,4,AI-assisted,5.8581
+reader_study_44,European Radiology,1,1,Standalone,9.4667
+reader_study_44,European Radiology,1,2,Standalone,12.0
+reader_study_44,European Radiology,1,3,AI-assisted,6.3833
+reader_study_44,European Radiology,1,4,AI-assisted,6.105
+reader_study_45,European Radiology,1,1,Standalone,12.1833
+reader_study_45,European Radiology,1,2,Standalone,9.5
+reader_study_45,European Radiology,1,3,AI-assisted,6.1833
+reader_study_45,European Radiology,1,4,AI-assisted,6.0103
+reader_study_46,European Radiology,1,1,Standalone,9.55
+reader_study_46,European Radiology,1,2,Standalone,10.5
+reader_study_46,European Radiology,1,3,AI-assisted,5.3833
+reader_study_46,European Radiology,1,4,AI-assisted,5.4539
+reader_study_47,European Radiology,1,1,Standalone,12.5167
+reader_study_47,European Radiology,1,2,Standalone,9.0
+reader_study_47,European Radiology,1,3,AI-assisted,5.45
+reader_study_47,European Radiology,1,4,AI-assisted,5.6708
+reader_study_48,European Radiology,1,1,Standalone,8.9167
+reader_study_48,European Radiology,1,2,Standalone,10.0
+reader_study_48,European Radiology,1,3,AI-assisted,5.1333
+reader_study_48,European Radiology,1,4,AI-assisted,5.1258
+reader_study_49,European Radiology,1,1,Standalone,8.55
+reader_study_49,European Radiology,1,2,Standalone,9.5
+reader_study_49,European Radiology,1,3,AI-assisted,6.2
+reader_study_49,European Radiology,1,4,AI-assisted,6.2472
+reader_study_50,European Radiology,1,1,Standalone,10.8667
+reader_study_50,European Radiology,1,2,Standalone,10.0
+reader_study_50,European Radiology,1,3,AI-assisted,5.1833
+reader_study_50,European Radiology,1,4,AI-assisted,4.9742
+reader_study_51,European Radiology,2,1,AI-assisted,2.4167
+reader_study_51,European Radiology,2,2,AI-assisted,1.0
+reader_study_51,European Radiology,2,3,Standalone,14.15
+reader_study_51,European Radiology,2,4,Standalone,14.6658
+reader_study_52,European Radiology,2,1,AI-assisted,2.8833
+reader_study_52,European Radiology,2,2,AI-assisted,4.0
+reader_study_52,European Radiology,2,3,Standalone,16.2167
+reader_study_52,European Radiology,2,4,Standalone,16.0856
+reader_study_53,European Radiology,2,1,AI-assisted,1.3667
+reader_study_53,European Radiology,2,2,AI-assisted,2.5
+reader_study_53,European Radiology,2,3,Standalone,13.2333
+reader_study_53,European Radiology,2,4,Standalone,13.7489
+reader_study_54,European Radiology,2,1,AI-assisted,1.5167
+reader_study_54,European Radiology,2,2,AI-assisted,2.0
+reader_study_54,European Radiology,2,3,Standalone,15.1
+reader_study_54,European Radiology,2,4,Standalone,15.7022
+reader_study_55,European Radiology,2,1,AI-assisted,1.65
+reader_study_55,European Radiology,2,2,AI-assisted,2.5
+reader_study_55,European Radiology,2,3,Standalone,14.9333
+reader_study_55,European Radiology,2,4,Standalone,15.6303
+reader_study_56,Radiology,2,1,AI-assisted,1.4
+reader_study_56,Radiology,2,2,AI-assisted,2.5
+reader_study_56,Radiology,2,3,Standalone,16.3833
+reader_study_56,Radiology,2,4,Standalone,16.6567
+reader_study_57,European Radiology,2,1,AI-assisted,2.3333
+reader_study_57,European Radiology,2,2,AI-assisted,3.5
+reader_study_57,European Radiology,2,3,Standalone,13.8
+reader_study_57,European Radiology,2,4,Standalone,13.3133
+reader_study_58,European Radiology,2,1,AI-assisted,1.6
+reader_study_58,European Radiology,2,2,AI-assisted,1.5
+reader_study_58,European Radiology,2,3,Standalone,14.6
+reader_study_58,European Radiology,2,4,Standalone,14.2483
+reader_study_59,European Radiology,2,1,AI-assisted,1.25
+reader_study_59,European Radiology,2,2,AI-assisted,1.0
+reader_study_59,European Radiology,2,3,Standalone,15.7
+reader_study_59,European Radiology,2,4,Standalone,15.3836
+reader_study_60,European Radiology,2,1,AI-assisted,0.6167
+reader_study_60,European Radiology,2,2,AI-assisted,1.0
+reader_study_60,European Radiology,2,3,Standalone,15.3333
+reader_study_60,European Radiology,2,4,Standalone,15.7197
+reader_study_61,European Radiology,2,1,AI-assisted,0.4
+reader_study_61,European Radiology,2,2,AI-assisted,1.5
+reader_study_61,European Radiology,2,3,Standalone,15.2167
+reader_study_61,European Radiology,2,4,Standalone,15.3567
+reader_study_62,Radiology,2,1,AI-assisted,0.1833
+reader_study_62,Radiology,2,2,AI-assisted,0.0
+reader_study_62,Radiology,2,3,Standalone,14.9
+reader_study_62,Radiology,2,4,Standalone,14.1975
+reader_study_63,Radiology,2,1,AI-assisted,0.8667
+reader_study_63,Radiology,2,2,AI-assisted,0.5
+reader_study_63,Radiology,2,3,Standalone,14.5167
+reader_study_63,Radiology,2,4,Standalone,14.2358
+reader_study_64,Radiology,2,1,AI-assisted,1.5667
+reader_study_64,Radiology,2,2,AI-assisted,1.5
+reader_study_64,Radiology,2,3,Standalone,15.1333
+reader_study_64,Radiology,2,4,Standalone,15.8378
+reader_study_65,European Radiology,2,1,AI-assisted,0.7667
+reader_study_65,European Radiology,2,2,AI-assisted,1.0
+reader_study_65,European Radiology,2,3,Standalone,16.5333
+reader_study_65,European Radiology,2,4,Standalone,15.9653
+reader_study_66,European Radiology,2,1,AI-assisted,0.8167
+reader_study_66,European Radiology,2,2,AI-assisted,1.5
+reader_study_66,European Radiology,2,3,Standalone,15.3667
+reader_study_66,European Radiology,2,4,Standalone,14.7219
+reader_study_67,European Radiology,2,1,AI-assisted,1.1333
+reader_study_67,European Radiology,2,2,AI-assisted,2.5
+reader_study_67,European Radiology,2,3,Standalone,16.6833
+reader_study_67,European Radiology,2,4,Standalone,16.3736
+reader_study_68,European Radiology,2,1,AI-assisted,1.45
+reader_study_68,European Radiology,2,2,AI-assisted,2.1667
+reader_study_68,European Radiology,2,3,Standalone,17.4167
+reader_study_68,European Radiology,2,4,Standalone,17.4136
+reader_study_69,European Radiology,2,1,AI-assisted,2.1167
+reader_study_69,European Radiology,2,2,AI-assisted,1.0
+reader_study_69,European Radiology,2,3,Standalone,16.3
+reader_study_69,European Radiology,2,4,Standalone,15.5561
+reader_study_70,European Radiology,2,1,AI-assisted,1.65
+reader_study_70,European Radiology,2,2,AI-assisted,1.5
+reader_study_70,European Radiology,2,3,Standalone,17.0167
+reader_study_70,European Radiology,2,4,Standalone,16.9042
+reader_study_71,European Radiology,2,1,AI-assisted,0.8333
+reader_study_71,European Radiology,2,2,AI-assisted,1.5
+reader_study_71,European Radiology,2,3,Standalone,14.7833
+reader_study_71,European Radiology,2,4,Standalone,15.0458
+reader_study_72,European Radiology,2,1,AI-assisted,0.7333
+reader_study_72,European Radiology,2,2,AI-assisted,1.5
+reader_study_72,European Radiology,2,3,Standalone,14.1833
+reader_study_72,European Radiology,2,4,Standalone,13.9122
+reader_study_73,European Radiology,2,1,AI-assisted,0.7333
+reader_study_73,European Radiology,2,2,AI-assisted,1.5
+reader_study_73,European Radiology,2,3,Standalone,15.85
+reader_study_73,European Radiology,2,4,Standalone,16.3608
+reader_study_74,Radiology,2,1,AI-assisted,0.6667
+reader_study_74,Radiology,2,2,AI-assisted,1.5
+reader_study_74,Radiology,2,3,Standalone,14.3667
+reader_study_74,Radiology,2,4,Standalone,13.9603
+reader_study_75,European Radiology,2,1,AI-assisted,1.4333
+reader_study_75,European Radiology,2,2,AI-assisted,3.0
+reader_study_75,European Radiology,2,3,Standalone,15.6333
+reader_study_75,European Radiology,2,4,Standalone,15.885
+reader_study_76,Radiology,2,1,AI-assisted,0.2
+reader_study_76,Radiology,2,2,AI-assisted,0.0
+reader_study_76,Radiology,2,3,Standalone,15.0333
+reader_study_76,Radiology,2,4,Standalone,15.1961
+reader_study_77,Radiology,2,1,AI-assisted,0.9833
+reader_study_77,Radiology,2,2,AI-assisted,1.5
+reader_study_77,Radiology,2,3,Standalone,15.1333
+reader_study_77,Radiology,2,4,Standalone,15.5033
+reader_study_78,European Radiology,2,1,AI-assisted,0.9167
+reader_study_78,European Radiology,2,2,AI-assisted,3.0
+reader_study_78,European Radiology,2,3,Standalone,14.9167
+reader_study_78,European Radiology,2,4,Standalone,14.1797
+reader_study_79,European Radiology,2,1,AI-assisted,0.6
+reader_study_79,European Radiology,2,2,AI-assisted,1.5
+reader_study_79,European Radiology,2,3,Standalone,16.1667
+reader_study_79,European Radiology,2,4,Standalone,16.4547
+reader_study_80,European Radiology,2,1,AI-assisted,0.9833
+reader_study_80,European Radiology,2,2,AI-assisted,2.5
+reader_study_80,European Radiology,2,3,Standalone,15.7167
+reader_study_80,European Radiology,2,4,Standalone,16.0458
+reader_study_81,European Radiology,2,1,AI-assisted,1.1
+reader_study_81,European Radiology,2,2,AI-assisted,3.5
+reader_study_81,European Radiology,2,3,Standalone,15.9
+reader_study_81,European Radiology,2,4,Standalone,15.5119
+reader_study_82,European Radiology,2,1,AI-assisted,0.8167
+reader_study_82,European Radiology,2,2,AI-assisted,1.0
+reader_study_82,European Radiology,2,3,Standalone,14.3833
+reader_study_82,European Radiology,2,4,Standalone,14.1264
+reader_study_83,European Radiology,2,1,AI-assisted,0.2
+reader_study_83,European Radiology,2,2,AI-assisted,0.0
+reader_study_83,European Radiology,2,3,Standalone,15.0167
+reader_study_83,European Radiology,2,4,Standalone,14.4594
+reader_study_84,AJR,2,1,AI-assisted,0.5333
+reader_study_84,AJR,2,2,AI-assisted,2.0
+reader_study_84,AJR,2,3,Standalone,16.2333
+reader_study_84,AJR,2,4,Standalone,16.5194
+reader_study_85,AJR,2,1,AI-assisted,1.2833
+reader_study_85,AJR,2,2,AI-assisted,2.0
+reader_study_85,AJR,2,3,Standalone,15.1
+reader_study_85,AJR,2,4,Standalone,15.5781
+reader_study_86,AJR,2,1,AI-assisted,1.3833
+reader_study_86,AJR,2,2,AI-assisted,3.5
+reader_study_86,AJR,2,3,Standalone,14.7
+reader_study_86,AJR,2,4,Standalone,15.3469
+reader_study_87,AJR,2,1,AI-assisted,0.6833
+reader_study_87,AJR,2,2,AI-assisted,2.0
+reader_study_87,AJR,2,3,Standalone,14.3333
+reader_study_87,AJR,2,4,Standalone,14.6878
+reader_study_88,AJR,2,1,AI-assisted,0.4667
+reader_study_88,AJR,2,2,AI-assisted,1.0
+reader_study_88,AJR,2,3,Standalone,14.0667
+reader_study_88,AJR,2,4,Standalone,13.7475
+reader_study_89,AJR,2,1,AI-assisted,1.2
+reader_study_89,AJR,2,2,AI-assisted,2.5
+reader_study_89,AJR,2,3,Standalone,15.3333
+reader_study_89,AJR,2,4,Standalone,15.5092
+reader_study_90,AJR,2,1,AI-assisted,1.2833
+reader_study_90,AJR,2,2,AI-assisted,2.0
+reader_study_90,AJR,2,3,Standalone,16.2
+reader_study_90,AJR,2,4,Standalone,15.6914
+reader_study_91,AJR,2,1,AI-assisted,0.75
+reader_study_91,AJR,2,2,AI-assisted,2.5
+reader_study_91,AJR,2,3,Standalone,14.85
+reader_study_91,AJR,2,4,Standalone,14.8014
+reader_study_92,AJR,2,1,AI-assisted,1.15
+reader_study_92,AJR,2,2,AI-assisted,3.0
+reader_study_92,AJR,2,3,Standalone,14.5
+reader_study_92,AJR,2,4,Standalone,14.0594
+reader_study_93,AJR,2,1,AI-assisted,1.2167
+reader_study_93,AJR,2,2,AI-assisted,4.0
+reader_study_93,AJR,2,3,Standalone,16.2333
+reader_study_93,AJR,2,4,Standalone,15.7528
+reader_study_94,AJR,2,1,AI-assisted,0.8
+reader_study_94,AJR,2,2,AI-assisted,3.0
+reader_study_94,AJR,2,3,Standalone,14.9667
+reader_study_94,AJR,2,4,Standalone,14.3531
+reader_study_95,AJR,2,1,AI-assisted,1.15
+reader_study_95,AJR,2,2,AI-assisted,2.5
+reader_study_95,AJR,2,3,Standalone,14.3833
+reader_study_95,AJR,2,4,Standalone,15.0664
+reader_study_96,AJR,2,1,AI-assisted,1.0833
+reader_study_96,AJR,2,2,AI-assisted,1.5
+reader_study_96,AJR,2,3,Standalone,15.1833
+reader_study_96,AJR,2,4,Standalone,15.7481
+reader_study_97,AJR,2,1,AI-assisted,0.65
+reader_study_97,AJR,2,2,AI-assisted,1.0
+reader_study_97,AJR,2,3,Standalone,14.2667
+reader_study_97,AJR,2,4,Standalone,14.3325
+reader_study_98,AJR,2,1,AI-assisted,0.7333
+reader_study_98,AJR,2,2,AI-assisted,3.0
+reader_study_98,AJR,2,3,Standalone,14.3667
+reader_study_98,AJR,2,4,Standalone,14.9886
+reader_study_99,AJR,2,1,AI-assisted,0.9667
+reader_study_99,AJR,2,2,AI-assisted,2.5
+reader_study_99,AJR,2,3,Standalone,15.0167
+reader_study_99,AJR,2,4,Standalone,15.7631
+reader_study_100,AJR,2,1,AI-assisted,0.5167
+reader_study_100,AJR,2,2,AI-assisted,1.5
+reader_study_100,AJR,2,3,Standalone,14.7333
+reader_study_100,AJR,2,4,Standalone,14.2689

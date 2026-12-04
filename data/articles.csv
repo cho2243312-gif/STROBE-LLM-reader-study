@@ -1,0 +1,141 @@
+phase,study_id,journal,doi
+1,AJR_01,AJR,10.2214/AJR.25.33279
+1,AJR_02,AJR,10.2214/AJR.25.33245
+1,AJR_03,AJR,10.2214/AJR.25.32745
+1,AJR_04,AJR,10.2214/AJR.25.33063
+1,AJR_05,AJR,10.2214/AJR.24.31476
+1,AJR_06,AJR,10.2214/AJR.25.32829
+1,AJR_07,AJR,10.2214/AJR.25.33005
+1,AJR_08,AJR,10.2214/AJR.24.32624
+1,AJR_09,AJR,10.2214/AJR.25.33288
+1,AJR_10,AJR,10.2214/AJR.25.33201
+1,ER_01,European Radiology,10.1007/s00330-025-12181-0
+1,ER_02,European Radiology,10.1007/s00330-025-12169-w
+1,ER_03,European Radiology,10.1007/s00330-025-12188-7
+1,ER_04,European Radiology,10.1007/s00330-025-12189-6
+1,ER_05,European Radiology,10.1007/s00330-025-12196-7
+1,ER_06,European Radiology,10.1007/s00330-025-12200-0
+1,ER_07,European Radiology,10.1007/s00330-025-12170-3
+1,ER_08,European Radiology,10.1007/s00330-025-12049-3
+1,ER_09,European Radiology,10.1007/s00330-025-12099-7
+1,ER_10,European Radiology,10.1007/s00330-025-12156-1
+1,Radiology_01,Radiology,10.1148/radiol.243803
+1,Radiology_02,Radiology,10.1148/radiol.250651
+1,Radiology_03,Radiology,10.1148/radiol.243951
+1,Radiology_04,Radiology,10.1148/radiol.250391
+1,Radiology_05,Radiology,10.1148/radiol.242993
+1,Radiology_06,Radiology,10.1148/radiol.243359
+1,Radiology_07,Radiology,10.1148/radiol.251251
+1,Radiology_08,Radiology,10.1148/radiol.250917
+1,Radiology_09,Radiology,10.1148/radiol.243627
+1,Radiology_10,Radiology,10.1148/radiol.251307
+2,ext01,Radiology,10.1148/radiol.251080
+2,ext02,Radiology,10.1148/radiol.252070
+2,ext03,Radiology,10.1148/radiol.252610
+2,ext04,Radiology,10.1148/radiol.243477
+2,ext05,European Radiology,10.1007/s00330-025-12318-1
+2,ext06,European Radiology,10.1007/s00330-026-12335-8
+2,ext07,European Radiology,10.1007/s00330-026-12334-9
+2,ext08,AJR,10.2214/AJR.25.34243
+2,ext09,AJR,10.2214/AJR.25.34197
+2,ext10,AJR,10.2214/AJR.25.34230
+3,reader_study_01,Radiology,10.1148/radiol.242194
+3,reader_study_02,Radiology,10.1148/radiol.242133
+3,reader_study_03,Radiology,10.1148/radiol.241677
+3,reader_study_04,Radiology,10.1148/radiol.241808
+3,reader_study_05,Radiology,10.1148/radiol.233264
+3,reader_study_06,Radiology,10.1148/radiol.241507
+3,reader_study_07,Radiology,10.1148/radiol.240916
+3,reader_study_08,Radiology,10.1148/radiol.240717
+3,reader_study_09,Radiology,10.1148/radiol.232225
+3,reader_study_10,Radiology,10.1148/radiol.240119
+3,reader_study_11,Radiology,10.1148/radiol.232415
+3,reader_study_12,Radiology,10.1148/radiol.232363
+3,reader_study_13,Radiology,10.1148/radiol.240587
+3,reader_study_14,Radiology,10.1148/radiol.240238
+3,reader_study_15,Radiology,10.1148/radiol.240599
+3,reader_study_16,Radiology,10.1148/radiol.232885
+3,reader_study_17,Radiology,10.1148/radiol.241397
+3,reader_study_18,Radiology,10.1148/radiol.233471
+3,reader_study_19,Radiology,10.1148/radiol.233371
+3,reader_study_20,Radiology,10.1148/radiol.233019
+3,reader_study_21,Radiology,10.1148/radiol.233029
+3,reader_study_22,Radiology,10.1148/radiol.240514
+3,reader_study_23,Radiology,10.1148/radiol.233424
+3,reader_study_24,Radiology,10.1148/radiol.241249
+3,reader_study_25,Radiology,10.1148/radiol.241603
+3,reader_study_26,Radiology,10.1148/radiol.233020
+3,reader_study_27,Radiology,10.1148/radiol.241793
+3,reader_study_28,Radiology,10.1148/radiol.241653
+3,reader_study_29,Radiology,10.1148/radiol.240331
+3,reader_study_30,Radiology,10.1148/radiol.240473
+3,reader_study_31,Radiology,10.1148/radiol.233229
+3,reader_study_32,Radiology,10.1148/radiol.242566
+3,reader_study_33,Radiology,10.1148/radiol.232996
+3,reader_study_34,Radiology,10.1148/radiol.241476
+3,reader_study_35,Radiology,10.1148/radiol.242006
+3,reader_study_36,Radiology,10.1148/radiol.241596
+3,reader_study_37,Radiology,10.1148/radiol.240876
+3,reader_study_38,Radiology,10.1148/radiol.241096
+3,reader_study_39,Radiology,10.1148/radiol.241158
+3,reader_study_40,Radiology,10.1148/radiol.240282
+3,reader_study_41,Radiology,10.1148/radiol.241646
+3,reader_study_42,Radiology,10.1148/radiol.241351
+3,reader_study_43,European Radiology,10.1007/s00330-026-12459-x
+3,reader_study_44,European Radiology,10.1007/s00330-026-12383-0
+3,reader_study_45,European Radiology,10.1007/s00330-026-12429-3
+3,reader_study_46,European Radiology,10.1007/s00330-026-12466-y
+3,reader_study_47,European Radiology,10.1007/s00330-025-12282-w
+3,reader_study_48,European Radiology,10.1007/s00330-026-12414-w
+3,reader_study_49,European Radiology,10.1007/s00330-026-12394-x
+3,reader_study_50,European Radiology,10.1007/s00330-026-12451-5
+3,reader_study_51,European Radiology,10.1007/s00330-026-12500-z
+3,reader_study_52,European Radiology,10.1007/s00330-026-12515-6
+3,reader_study_53,European Radiology,10.1007/s00330-026-12325-w
+3,reader_study_54,European Radiology,10.1007/s00330-026-12380-3
+3,reader_study_55,European Radiology,10.1007/s00330-026-12481-z
+3,reader_study_56,Radiology,10.1148/radiol.240281
+3,reader_study_57,European Radiology,10.1007/s00330-026-12435-5
+3,reader_study_58,European Radiology,10.1007/s00330-026-12433-7
+3,reader_study_59,European Radiology,10.1007/s00330-026-12504-9
+3,reader_study_60,European Radiology,10.1007/s00330-026-12417-7
+3,reader_study_61,European Radiology,10.1007/s00330-026-12424-8
+3,reader_study_62,Radiology,10.1148/radiol.243651
+3,reader_study_63,Radiology,10.1148/radiol.242122
+3,reader_study_64,Radiology,10.1148/radiol.242570
+3,reader_study_65,European Radiology,10.1007/s00330-026-12415-9
+3,reader_study_66,European Radiology,10.1007/s00330-026-12406-w
+3,reader_study_67,European Radiology,10.1007/s00330-026-12353-6
+3,reader_study_68,European Radiology,10.1007/s00330-026-12402-0
+3,reader_study_69,European Radiology,10.1007/s00330-026-12443-5
+3,reader_study_70,European Radiology,10.1007/s00330-026-12464-0
+3,reader_study_71,European Radiology,10.1007/s00330-026-12390-1
+3,reader_study_72,European Radiology,10.1007/s00330-026-12493-9
+3,reader_study_73,European Radiology,10.1007/s00330-026-12484-w
+3,reader_study_74,Radiology,10.1148/radiol.233081
+3,reader_study_75,European Radiology,10.1007/s00330-026-12412-y
+3,reader_study_76,Radiology,10.1148/radiol.243463
+3,reader_study_77,Radiology,10.1148/radiol.242248
+3,reader_study_78,European Radiology,10.1007/s00330-025-11761-4
+3,reader_study_79,European Radiology,10.1007/s00330-025-11726-7
+3,reader_study_80,European Radiology,10.1007/s00330-025-11733-8
+3,reader_study_81,European Radiology,10.1007/s00330-025-11702-1
+3,reader_study_82,European Radiology,10.1007/s00330-025-11713-y
+3,reader_study_83,European Radiology,10.1007/s00330-025-11747-2
+3,reader_study_84,AJR,10.2214/AJR.25.33636
+3,reader_study_85,AJR,10.2214/AJR.24.32216
+3,reader_study_86,AJR,10.2214/AJR.24.32278
+3,reader_study_87,AJR,10.2214/AJR.25.32746
+3,reader_study_88,AJR,10.2214/AJR.24.31830
+3,reader_study_89,AJR,10.2214/AJR.24.31972
+3,reader_study_90,AJR,10.2214/AJR.24.32470
+3,reader_study_91,AJR,10.2214/AJR.24.32323
+3,reader_study_92,AJR,10.2214/AJR.24.32434
+3,reader_study_93,AJR,10.2214/AJR.24.32433
+3,reader_study_94,AJR,10.2214/AJR.24.32309
+3,reader_study_95,AJR,10.2214/AJR.24.31724
+3,reader_study_96,AJR,10.2214/AJR.24.32076
+3,reader_study_97,AJR,10.2214/AJR.24.32035
+3,reader_study_98,AJR,10.2214/AJR.24.31763
+3,reader_study_99,AJR,10.2214/AJR.24.32274
+3,reader_study_100,AJR,10.2214/AJR.25.32697
